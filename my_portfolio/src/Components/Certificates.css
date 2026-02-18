@@ -1,0 +1,137 @@
+.certificate-section{
+  /* border: 2px solid black ; */
+     margin-top: px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(2, 17, 31);
+    height: 100%;
+  width: 100%;
+  right: 10px;
+  padding: 1px 10px 10px 10px;
+  position: relative;
+}
+.left-slider{
+  /* border: 2px solid blue; */
+   width: 50%;
+    height: 600px;
+    /* border: 2px solid red; */
+    display: flex;
+}
+
+.circleline-div{
+  /* border: 2px solid red; */
+ height: 88%;
+      width: 20%;
+      margin-top: 30px;
+      position: relative;
+      left: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+}
+.circle-div{
+  width: 50px;
+        height: 50px;
+        border-radius: 50px;
+        background-color: aqua;
+        box-shadow: 2px 2px 30px aqua;
+}
+.line-div{
+    width: 2px;
+        height: 160px;
+        background-color: whitesmoke;
+}
+
+.certificate-info{
+  height: 88%;
+        width: 40%;
+        margin-top: 130px;
+        position: relative;
+        left: 110px;
+}
+
+.upgrad-div{
+   width: 395px;
+        height: 140px;
+        /* border: 2px solid violet; */
+        position: relative;
+        top: 20px;
+        left: 1px;
+}
+ .upgrad-div ul li{
+        list-style: none;
+        color: aliceblue;
+    }
+    .upgrad-div  h3{
+         background: linear-gradient(to right, rgba(105, 249, 222, 0.744), rgb(204, 237, 253));
+    background-clip: text;
+    color: transparent;
+    font-size: 20px;
+    } 
+
+.ccsu-div{
+        width: 290px;
+        height: 140px;
+        /* border: 2px solid violet; */
+        position: relative;
+        top: 50px;
+        left: 5px;
+}
+ .ccsu-div ul li{
+        list-style: none;
+        color: aliceblue;
+    }
+ .ccsu-div  h3{
+         background: linear-gradient(to right, rgba(105, 249, 222, 0.744), rgb(204, 237, 253));
+    background-clip: text;
+    color: transparent;
+    font-size: 20px;
+    } 
+.slider{
+  /* border: 2px solid red; */
+     width: 50%;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+@media (max-width:720px) {
+ 
+
+  .left-slider{
+    /* border: 1px solid red; */
+    width: 40px;
+  }
+
+  .circleline-div{
+    /* border: 1px solid pink; */
+    left: 14px;
+  }
+
+  .certificate-info{
+    /* border: 1px solid violet; */
+    left: 15px;
+    top: -30px;
+    
+  }
+
+  .upgrad-div{
+    /* border: 1px solid orange; */
+    width: 270px;
+    height: 190px;
+    left: 20px;
+  }
+
+  .ccsu-div{
+    /* border: 1px solid yellowgreen; */
+    left: 18px;
+  }
+}
+
+

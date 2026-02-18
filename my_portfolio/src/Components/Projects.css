@@ -1,0 +1,25 @@
+.projects-section{
+    border: 2px solid black;
+    
+     padding: 1px 10px 10px 10px;
+  
+  
+  height: 100%;
+  width: 100%;
+  right: 10px;
+  position: relative;
+  background-color: rgb(2, 17, 31);
+}
+
+.projects-heading{
+    text-align: center;
+}
+
+.card-div{
+  border: 2px solid red;
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+    margin: 40px;
+}

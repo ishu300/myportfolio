@@ -1,0 +1,118 @@
+.header-class{
+    /* border: 2px solid black; */
+    position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%; /* full screen width */
+  background-color: rgb(2, 17, 31);
+  z-index: 1000;
+  color: aliceblue;
+}
+
+.nav-class{
+    margin: 10px;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-class{
+    font-size: 30px;
+    position: relative;
+    left: 10px;
+    background: linear-gradient(to right, rgb(70, 242, 242), rgb(204, 237, 253));
+    background-clip: text;
+    color: transparent;
+}
+
+.desktopmenu{
+    /* border: 2px solid blue; */
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+
+.active{
+    color: aqua;
+    border-bottom: 2px solid rgb(44, 171, 169);
+}
+
+nav ul a{
+    cursor: pointer;
+}
+
+nav ul a:hover{
+    color: aqua;
+    border-bottom: 2px solid black;
+}
+
+.hamburger{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-direction: column;
+    display: none;
+}
+
+.ham{
+    width: 40px;
+    height: 2px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+   transition: all 0.5s;
+}
+
+ .mobilemenu{
+    position: absolute;
+    top: 22px;
+    width: 100%;
+    height: 100vh;
+    list-style: none;
+    background-color: rgba(2, 35, 63, 0.705);
+    backdrop-filter: blur(7px);
+    right: 0;
+    transform: translateX(100%);
+    transition: all 0.5s;
+    color: rgb(1, 16, 16);
+     gap: 40px; 
+     display: flex;
+     align-items:center;
+     justify-content: center;
+     flex-direction: column;
+} 
+
+
+
+.activemobile{
+    transform: translatex(0);
+}
+
+.activeham .ham:nth-child(1){
+    transform: rotate(45deg);
+    position: relative;
+    top: 8px;
+}
+.activeham .ham:nth-child(2){
+    opacity: 0;
+}
+.activeham .ham:nth-child(3){
+    transform: rotate(-45deg);
+    position: relative;
+    top: -12px;
+}
+
+
+
+@media (max-width:750px){
+    .desktopmenu{
+        display: none;
+    }
+
+    .hamburger{
+        display: flex;
+    }
+}

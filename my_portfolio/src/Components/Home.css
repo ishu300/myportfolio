@@ -1,0 +1,147 @@
+.hero-section{
+text-align: center; /* h1 ko center karne ke liye */
+  padding: 1px 10px 10px 10px;
+  /* border: 2px solid rgb(139, 36, 36); */
+  margin-top: 70px;
+  height: 100%;
+  width: 100%;
+  right: 10px;
+  position: relative;
+  background-color: rgb(2, 17, 31);
+}
+
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px; /* left-right ke beech gap */
+  /* border: 2px solid black; */
+  height: 800px;
+  flex-wrap: wrap;
+}
+
+
+.hero-description{
+    /* border: 2px solid blue; */
+    flex: 1 1 400px;
+    position: relative;
+    width: 770px;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    top: -50px;
+}
+
+    .line1{
+      font-size: 30px;
+      position: relative;
+      right: 270px;
+      top: -40px;
+      color: aliceblue;
+    }
+
+    .line2{
+      font-size: 60px;
+      position: relative;
+      right: 130px;
+      top: -40px;
+      background: linear-gradient(to right, rgb(70, 242, 242), rgb(204, 237, 253));
+    background-clip: text;
+    color: transparent;
+    }
+
+    .line3{
+      font-size: 20px;
+      position: relative;
+      right: 170px;
+      top: -30px;
+      color: aliceblue;
+    }
+
+    .btn{
+      position: relative;
+      right: 260px;
+      top:-5px;
+      border: 1px solid skyblue;
+      
+       background-color: skyblue;
+      color: rgb(29, 93, 93);;
+      width: 70px;
+      height: 30px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     border-radius: 15px;
+    }
+
+    .btn:hover{
+     background-color: rgb(21, 120, 120);
+      color: black;
+    }
+
+    
+
+.hero-image{
+   /* border: 2px solid red;   */
+ position: relative;
+ width: 500px;
+ height: 800px;
+ top: -40px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ right: 110px;
+}
+
+.hero-image img{
+   width: 490px; 
+    /* border-radius: 600px;  */
+    filter: drop-shadow(2px 2px 10px  rgba(0, 166, 255, 0.626));
+    background: transparent;
+     clip-path: circle(40% at center);
+}
+
+@media (max-width:750px) {
+
+  .hero-section{
+    border: 1px solid red;
+    position: relative;
+    top: -18px;
+  }
+
+  .home-content{
+    flex-direction: column;
+    flex-direction: column-reverse;
+  }
+  .hero-image{
+    top: 10px;
+    width: 400px;
+    height: 400px;
+  }
+  .hero-description{
+    width: 500px;
+    height: 500px;
+  }
+  .line1{
+    font-size: 20px;
+    right: 240px;
+    top: 10px;
+  }
+  .line2{
+    font-size: 30px;
+    right: 180px;
+    top: 15px;
+  }
+
+.line3{
+  font-size: 20px;
+  right: 150px;
+  top: 25px;
+}
+
+.btn{
+  left: 20px;
+}
+}
